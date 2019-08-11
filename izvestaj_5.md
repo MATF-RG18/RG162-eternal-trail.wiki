@@ -4,7 +4,7 @@
   takođe, ceo mehanizam se sada mnogo lakše koristi unutar koda (za detalje pogledati kod)
   čime je postignuta željena jednostavnost i čitkost koda za iscrtavanje prepreka na stazi
 
-U ovom commitu glavni koncepti igre su implementirani do kraja. U planu je nastavak rada na
+U ovom commit-u glavni koncepti igre su implementirani do kraja. U planu je nastavak rada na
 mehanizmu detekcije kolizija: ostaje kao cilj povećati fleksibilnost celog mehanizma 
 kako bi se mogao primeniti na različite tipove objekata. 
 Igra sada ulazi u završnu fazu izrade. Dosadašnjim radom stvorena je podloga za implementaciju
