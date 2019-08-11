@@ -8,4 +8,4 @@
 
 U narednom report-u u planu je implementacija šablona prepreka na stazi i njihovo nasumično generisanje. Takođe, u planu je i početak implementacije kolizija sa preprekama.
 
-![](https://github.com/MATF-RG18/RG162-eternal-trail/blob/master/Screenshots/et2.3.gif)
+![](https://github.com/MATF-RG18/RG162-eternal-trail/blob/master/Screenshots/et3.gif)
