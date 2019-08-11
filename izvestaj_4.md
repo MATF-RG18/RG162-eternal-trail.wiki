@@ -9,4 +9,4 @@ Za naredni report u planu je dalja implementacija šablona tj. dodavanje novih �
 prepreka. Takođe je u planu dalji razvoj kolizije. Ideja je mehanizam kolizije učiniti fleksibilnijim i lakšim za
 korišćenje unutar koda.
 
-![et_4](https://github.com/MATF-RG18/RG162-eternal-trail/blob/master/Screenshots/et_4.gif)
+![](https://github.com/MATF-RG18/RG162-eternal-trail/blob/master/Screenshots/et4.gif)
