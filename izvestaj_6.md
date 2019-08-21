@@ -23,5 +23,4 @@
 Ovim commit-om projekat je završen :slightly_smiling_face: 
 
 
-
 ![et6](https://github.com/MATF-RG18/RG162-eternal-trail/blob/master/Screenshots/et6.gif)
